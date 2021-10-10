@@ -1,4 +1,4 @@
-I have fixed the scanlogd libpcap support for capturing on all interfaces of the linux machine. I have also modified the default libpcap setting to capturing om all interfaces.
+I have fixed the scanlogd libpcap support for capturing on all interfaces of the linux machine. I have also modified the default libpcap setting to capturing on all interfaces.
 
 ## Why?
 * When capturing on all interfaces, you can detect portscans on a Linux router for a whole network behind the router.
