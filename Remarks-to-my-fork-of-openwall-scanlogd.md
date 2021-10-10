@@ -5,7 +5,7 @@ I have fixed the scanlogd libpcap support for capturing on all interfaces of the
 * You can also detect portscans originating from your network.
 
 ## Why libpcap?
-* With Linux RAW sockets the Linux firewall (iptables/nftables) drops packets before passing the to scanlogd. This makes scanlogd very limited with restrictive firewall settings.
+* With Linux RAW sockets the Linux firewall (iptables/nftables) drops packets before passing them to scanlogd. This makes scanlogd very limited with restrictive firewall settings.
 * libnids is not maintained for 7 years
 
 ## Why scanlogd?
